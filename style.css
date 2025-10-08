@@ -1,0 +1,247 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.main {
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7)50%, rgba(0, 0, 0, 0.7)50%), url(https://images8.alphacoders.com/135/1351638.png);
+    background-size: cover;
+    height: 109vh;
+    background-size: cover;
+}
+
+.navbar {
+    width: 100%;
+    height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+.menu ul li a:hover {
+    color: #ff0000;
+    border-bottom: 2px solid white;
+    padding-bottom: 3px;
+
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    background: transparent;
+}
+
+.srch {
+    padding: 5px 10px;
+    border-radius: 1px;
+    border: none;
+    outline: none;
+    background: transparent;
+    border-bottom-left-radius:5px;
+    border-top-left-radius: 5px;
+    color: #fff;
+    border: 1px solid #a7a7a7;
+}
+
+.btn {
+    padding: 5px 10px;
+    margin-left: 1px;
+    background: #ececec;
+    border: none;
+    color: #000000;
+    cursor: pointer;
+    
+}
+
+.btn:focus {
+    outline: none;
+}   
+
+.srch:focus {
+    outline: none;
+}
+
+.content {
+    color: #ffffff;
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    position: relative;
+}
+
+
+.content .par{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family: Arial;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+}
+
+.content h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    padding-left: 20px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+
+.cn:hover {
+    color: rgb(247, 246, 246);
+}
+
+.content span {
+    color: rgb(255, 0, 0);
+    font-size: 60px;
+}
+
+.form {
+    width: 250px;
+    height: 380px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7)50%, rgba(0, 0, 0, 0.7)50%);
+    position: absolute;
+    top: -20px;
+    left: 870px;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.form h2 {
+    width: 220px;
+    font-family: sans-serif;
+    text-align: center;
+    color: #000000;
+    font-size: 22px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 8px;
+}
+
+.form input {
+    width: 240px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid #838383;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+.form input:focus {
+    outline: none;
+}
+
+::placeholder {
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}   
+
+input  {
+    text-align: center;
+}
+
+.btnn {
+    width: 160px;
+    height: 40px;
+    background: #ffffff;
+    border: none;
+    margin-top: 10px;
+    margin-left: 40px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btnn:hover {
+    background: #ff0000;
+    color: #ffffff;
+}
+
+.btnn a{
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+
+.form .link {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    padding-top: 20px;
+    text-align: center;
+}
+.logo a {
+    color: #ffffff; 
+    text-decoration: none;
+}
+
+.logo a:hover {
+    color: #ff0000;
+}
+
+.form .link a{
+    text-decoration: none;
+    color: #b600c7;
+}
+
+body.about {
+  background: url('https://wallpapers.com/images/featured/rammstein-pa10ir5omcz3skii.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.contact {
+  background: url('https://imagebee.org/vehicles/pantera/pantera-3-2560x1440.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.home {
+  background: url('https://images2.alphacoders.com/849/thumb-1920-849328.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.product {
+  background: url('https://wallpapers.com/images/hd/megadeth-band-logoon-black-background-msd97hiynmtr0g7d.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+body.services {
+  background: url('https://images8.alphacoders.com/400/400957.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+
